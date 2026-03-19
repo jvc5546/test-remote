@@ -1,0 +1,13 @@
+build:
+  web:
+    context: .
+
+deploy:
+  remote: true
+  compose: docker-compose.yml
+
+dev:
+  web:
+    command: node app/server.js
+    sync:
+      - .:/usr/src/app
